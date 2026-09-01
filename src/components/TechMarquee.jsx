@@ -4,7 +4,6 @@ import {
     SiOpencv,
     SiTensorflow,
     SiReact,
-    SiJavascript,
     SiNodedotjs,
     SiPostgresql,
     SiCplusplus,

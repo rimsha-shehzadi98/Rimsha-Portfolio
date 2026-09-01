@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
+import logo from "../assets/logo.png";
 
 export default function Navbar() {
     const [scrolled, setScrolled] = useState(false);
+    const [logoError, setLogoError] = useState(false);
 
     useEffect(() => {
         function handleScroll() {
@@ -15,8 +17,15 @@ export default function Navbar() {
         <nav className={scrolled ? "scrolled" : ""}>
             <div className="wrap">
                 <a href="#" className="logo">
-                    {/* Replace with: <img src="/logo.png" alt="Rimsha Shehzadi" /> */}
-                    RS
+                    {!logoError ? (
+                        <img
+                            src={logo}
+                            alt="Rimsha Shehzadi"
+                            onError={() => setLogoError(true)}
+                        />
+                    ) : (
+                        "RS"
+                    )}
                 </a>
                 <div className="navlinks">
                     <a href="#about">About</a>

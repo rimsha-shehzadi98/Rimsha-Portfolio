@@ -8,7 +8,6 @@ import Projects from "./components/Projects";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import Reveal from "./components/Reveal";
 
 export default function App() {
   return (
@@ -16,12 +15,12 @@ export default function App() {
       <Navbar />
       <Hero />
       <TechMarquee />
-      <Reveal><About /></Reveal>
-      <Reveal><Skills /></Reveal>
-      <Reveal><Services /></Reveal>
-      <Reveal><Projects /></Reveal>
-      <Reveal><Experience /></Reveal>
-      <Reveal><Contact /></Reveal>
+      <About />
+      <Skills />
+      <Services />
+      <Projects />
+      <Experience />
+      <Contact />
       <Footer />
     </>
   );

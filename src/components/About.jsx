@@ -5,7 +5,8 @@ export default function About() {
                 <div className="about-modern-grid">
                     <div className="about-intro">
                         <div className="about-heading">
-                            <div className="sec-label">01 / About</div>
+                            <span className="skills-num">01</span>
+                            <div className="sec-label">ABOUT</div>
                             <h2 className="about-main-title">
                                 Building at the intersection of
                                 <span>AI × software × reality.</span>
